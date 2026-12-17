@@ -7,7 +7,7 @@
   "scripts": {
     "dev": "concurrently -k \"vite --host 127.0.0.1\" \"wait-on http://127.0.0.1:5173 && tsc -p tsconfig.electron.json && electron .\"",
     "build:web": "tsc --noEmit && vite build && tsc -p tsconfig.electron.json",
-    "build": "npm run build:web && electron-builder --win nsis",
+    "build": "npm run build:web && electron-builder --win nsis --publish never",
     "typecheck": "tsc --noEmit && tsc -p tsconfig.electron.json --noEmit"
   },
   "dependencies": {
